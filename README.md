@@ -4,6 +4,15 @@ I'm **Adityanand Rai**, a Computer Engineering student at **Marwadi University**
 
 [LinkedIn](https://www.linkedin.com/in/adityanand-rai-7943b82b8/) · [Instagram](https://www.instagram.com/adityanand_rai/)
 
+## Research
+
+**[AI-Based Prediction of North Magnetic Dip Pole Movement Using Machine Learning Regression](./research/north-magnetic-dip-pole.pdf)**  
+Adityanand Rai and Dhara Joshi · [Two-page version](./research/north-magnetic-dip-pole-compact.pdf)
+
+How far off are predictions of the north magnetic dip pole when models have to extrapolate beyond their training years? We compared five regression methods using 436 annual positions from NOAA/NCEI. We represented each position as a 3D unit vector to handle crossings of the 180° meridian.
+
+Cubic ridge regression achieved the lowest mean great-circle error, **207 km** on the 1938–2025 test period. The 2026–2035 projections are experimental and have no official NOAA forecast status.
+
 ## Hackathon highlight
 
 **1st place at Marwadi University · TCS Technology Day & AI Hackathon**
