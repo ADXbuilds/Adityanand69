@@ -1,16 +1,20 @@
-# Hi, I'm Adityanand Rai 👋
+![Adityanand Rai — Full-stack developer and aspiring AI engineer](./assets/banner.svg)
 
-**Computer Engineering student at Marwadi University · Full-stack developer · Aspiring AI engineer**
+I'm **Adityanand Rai**, a Computer Engineering student at **Marwadi University**. I build full-stack web apps and study how AI models interpret images and generate text. My current experiments use Vision Transformers for image classification and GPT-2 for text generation.
 
-I build web apps and explore how machine learning can help people find and understand information. Right now, I'm working with vision transformers for image classification and language models for text generation.
+[Explore my repositories](https://github.com/Adityanand69?tab=repositories) · [Discuss a project](https://github.com/Adityanand69/Adityanand69/issues/new)
 
 ## Hackathon highlight
 
 **1st place at Marwadi University · TCS Technology Day & AI Hackathon**
 
-My team built **Creatora AI**, a marketplace where brands can find AI creators for a campaign. Creators showcase their work and the models they used, while brands share briefs, budgets and licensing requirements.
+My team built **Creatora AI** to help brands find AI creators for campaigns. Creators show their work and the models behind it. Brands share a brief, budget and licensing requirements so both sides can decide whether the project fits.
 
-## Selected projects
+## Tools I use
+
+![Python, PyTorch, React, TypeScript, Node.js, Express, MongoDB, C#, .NET and Git](https://skillicons.dev/icons?i=python,pytorch,react,ts,nodejs,express,mongodb,cs,dotnet,git&perline=10)
+
+## Featured projects
 
 | Project | What you can do | Built with |
 | --- | --- | --- |
@@ -18,9 +22,8 @@ My team built **Creatora AI**, a marketplace where brands can find AI creators f
 | [Placement Dashboard](https://github.com/Adityanand69/PlacementDashboard) | Check placement totals and see each student's placement status. | C#, ASP.NET MVC, Razor |
 | [Inventory Management](https://github.com/Adityanand69/InventoryManagement) | Add products, update their details and remove items from the catalog. | C#, ASP.NET MVC, Razor |
 
-## What I'm learning
+## GitHub activity
 
-- **Computer vision** · How a Vision Transformer turns image patches into a class prediction.
-- **Natural language processing** · How tokenization and sampling affect GPT-2 completions.
+![23 public repositories, 46 contributions in the past 12 months, and a peak of 17 in one day. An animated snake traces the active days.](./assets/stats.svg)
 
-I'm open to collaborating on applied AI projects and developer tools. If you're working on something similar, [start a conversation](https://github.com/Adityanand69/Adityanand69/issues/new).
+<sub>Snapshot from 19 December 2026 · [View current activity](https://github.com/Adityanand69#js-contribution-activity-description)</sub>
