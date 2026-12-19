@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
+<title>Adityanand Rai • Full-stack developer and aspiring AI engineer</title>
+<defs><linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#091324"/><stop offset="1" stop-color="#172951"/></linearGradient><linearGradient id="wave"><stop stop-color="#55e6cd"/><stop offset="1" stop-color="#9992ff"/></linearGradient>
+<clipPath id="line"><rect id="mask" width="555" height="40"/></clipPath></defs>
+<style>@keyframes type{0%,7%{width:0}68%,100%{width:555px}}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:no-preference){#mask{animation:type 5s steps(42) 1}#cursor{animation:blink 1s steps(1) 6}}</style>
+<rect width="1000" height="250" rx="22" fill="url(#bg)"/>
+<g stroke="url(#wave)" fill="none" stroke-width="1.6">
+<path d="M610 195 C715 190 805 -190 982 88" opacity="0.38"/>
+<path d="M610 197 C715 182 805 -174 982 92" opacity="0.40"/>
+<path d="M610 199 C715 174 805 -158 982 96" opacity="0.41"/>
+<path d="M610 201 C715 166 805 -142 982 100" opacity="0.43"/>
+<path d="M610 203 C715 158 805 -126 982 104" opacity="0.45"/>
+<path d="M610 205 C715 150 805 -110 982 108" opacity="0.47"/>
+<path d="M610 207 C715 142 805 -94 982 112" opacity="0.48"/>
+<path d="M610 209 C715 134 805 -78 982 116" opacity="0.50"/>
+<path d="M610 211 C715 126 805 -62 982 120" opacity="0.52"/>
+<path d="M610 213 C715 118 805 -46 982 124" opacity="0.53"/>
+<path d="M610 215 C715 110 805 -30 982 128" opacity="0.55"/>
+<path d="M610 217 C715 102 805 -14 982 132" opacity="0.57"/>
+<path d="M610 219 C715 94 805 2 982 136" opacity="0.58"/>
+<path d="M610 221 C715 86 805 18 982 140" opacity="0.60"/>
+<path d="M610 223 C715 78 805 34 982 144" opacity="0.62"/>
+<path d="M610 225 C715 70 805 50 982 148" opacity="0.64"/>
+<path d="M610 227 C715 62 805 66 982 152" opacity="0.65"/>
+<path d="M610 229 C715 54 805 82 982 156" opacity="0.67"/>
+<path d="M610 231 C715 46 805 98 982 160" opacity="0.69"/>
+<path d="M610 233 C715 38 805 114 982 164" opacity="0.70"/>
+<path d="M610 235 C715 30 805 130 982 168" opacity="0.72"/>
+<path d="M610 237 C715 22 805 146 982 172" opacity="0.74"/>
+<path d="M610 239 C715 14 805 162 982 176" opacity="0.75"/>
+<path d="M610 241 C715 6 805 178 982 180" opacity="0.77"/>
+<path d="M610 243 C715 -2 805 194 982 184" opacity="0.79"/>
+<path d="M610 245 C715 -10 805 210 982 188" opacity="0.81"/>
+<path d="M610 247 C715 -18 805 226 982 192" opacity="0.82"/>
+<path d="M610 249 C715 -26 805 242 982 196" opacity="0.84"/>
+<path d="M610 251 C715 -34 805 258 982 200" opacity="0.86"/>
+<path d="M610 253 C715 -42 805 274 982 204" opacity="0.87"/>
+<path d="M610 255 C715 -50 805 290 982 208" opacity="0.89"/>
+<path d="M610 257 C715 -58 805 306 982 212" opacity="0.91"/>
+<path d="M610 259 C715 -66 805 322 982 216" opacity="0.92"/>
+</g>
+<g font-family="Arial,sans-serif"><text x="47" y="61" fill="#68e7cf" font-size="17" letter-spacing="3" font-weight="bold">COMPUTER ENGINEERING</text>
+<text x="43" y="137" font-size="65" font-weight="bold" letter-spacing="-2" fill="#f5f8ff">Adityanand Rai</text></g>
+<g transform="translate(47 161)" font-family="monospace" font-size="22" fill="#ccdcfa"><text y="27" fill="#68e7cf">&gt;</text><g transform="translate(23)" clip-path="url(#line)"><text y="27" textLength="535" lengthAdjust="spacingAndGlyphs">Full-stack developer · Aspiring AI engineer</text><path id="cursor" d="M544 6v25" stroke="#68e7cf" stroke-width="3"/></g></g></svg>
