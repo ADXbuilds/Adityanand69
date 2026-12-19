@@ -2,7 +2,7 @@
 
 I'm **Adityanand Rai**, a Computer Engineering student at **Marwadi University**. I build full-stack web apps and study how AI models interpret images and generate text. My current experiments use Vision Transformers for image classification and GPT-2 for text generation.
 
-[Explore my repositories](https://github.com/Adityanand69?tab=repositories) · [Discuss a project](https://github.com/Adityanand69/Adityanand69/issues/new)
+[LinkedIn](https://www.linkedin.com/in/adityanand-rai-7943b82b8/) · [Instagram](https://www.instagram.com/adityanand_rai/)
 
 ## Hackathon highlight
 
